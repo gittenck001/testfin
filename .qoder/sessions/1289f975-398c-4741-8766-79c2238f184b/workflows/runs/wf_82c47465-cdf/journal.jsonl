@@ -1,0 +1,88 @@
+{"type":"started","key":"v2:0dcb2c44997ecb9c74d02dd3539d48b9e8a28b1315b67f4aa9939ab13049d582","timestamp":1784988575806}
+{"type":"started","key":"v2:c34f44f107feaa0da6c79dda94063432bd0a48ac937601a7bd10bb092bf986ee","timestamp":1784988575806}
+{"type":"started","key":"v2:07b4d0985b4e842bcd7bbda853c5be5cad15bcb207478b94938f856355c782a1","timestamp":1784988575806}
+{"type":"started","key":"v2:9b735af03bd30a76a24ec002eb35429e75a5fc2e508b1feb9b3a9d4fa2fd22bc","timestamp":1784988575806}
+{"type":"started","key":"v2:7bc7a8de7c656852824bae8e14747413c7c32d70a6ae533b4bc354a89b1504c2","timestamp":1784988575806}
+{"type":"started","key":"v2:f95213552f7a4061376017ac533375af177f263a6eb2dd424985df7030517e0a","timestamp":1784988575806}
+{"type":"started","key":"v2:5603ae4a0cfee462db547b4920fc73a2c4a274436df6c6d355b5e26e017ff889","timestamp":1784988575806}
+{"type":"started","key":"v2:39b787125301e4ab81e525a4e6b68468e9711b687b6685b829157db80f51d64e","timestamp":1784988575806}
+{"type":"started","key":"v2:c3401d42d1cfe1a3bfa3576d58342374a00cb151b2f4f083f0ee4004091c09f5","timestamp":1784988575806}
+{"type":"started","key":"v2:70e014f415fbbe87e607861a71b19e73df5f9c07c3da3ddb59ba12358eacf49a","timestamp":1784988575806}
+{"type":"event","key":"v2:0dcb2c44997ecb9c74d02dd3539d48b9e8a28b1315b67f4aa9939ab13049d582","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:c34f44f107feaa0da6c79dda94063432bd0a48ac937601a7bd10bb092bf986ee","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:9b735af03bd30a76a24ec002eb35429e75a5fc2e508b1feb9b3a9d4fa2fd22bc","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:7bc7a8de7c656852824bae8e14747413c7c32d70a6ae533b4bc354a89b1504c2","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:5603ae4a0cfee462db547b4920fc73a2c4a274436df6c6d355b5e26e017ff889","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:f95213552f7a4061376017ac533375af177f263a6eb2dd424985df7030517e0a","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:07b4d0985b4e842bcd7bbda853c5be5cad15bcb207478b94938f856355c782a1","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:c3401d42d1cfe1a3bfa3576d58342374a00cb151b2f4f083f0ee4004091c09f5","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:39b787125301e4ab81e525a4e6b68468e9711b687b6685b829157db80f51d64e","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"event","key":"v2:70e014f415fbbe87e607861a71b19e73df5f9c07c3da3ddb59ba12358eacf49a","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988575811}
+{"type":"started","key":"v2:d66ad87757f20cb86cb91d4700dd4fa006d7aeea20cb88f32d69fb89eaf5ece8","timestamp":1784988606276}
+{"type":"event","key":"v2:c34f44f107feaa0da6c79dda94063432bd0a48ac937601a7bd10bb092bf986ee","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988606276}
+{"type":"event","key":"v2:d66ad87757f20cb86cb91d4700dd4fa006d7aeea20cb88f32d69fb89eaf5ece8","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988606278}
+{"type":"event","key":"v2:f95213552f7a4061376017ac533375af177f263a6eb2dd424985df7030517e0a","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988606449}
+{"type":"started","key":"v2:cedf8aa3818f743af763d04ae6d04bd27a9a2857e006270513b635b11dbb4295","timestamp":1784988606449}
+{"type":"event","key":"v2:cedf8aa3818f743af763d04ae6d04bd27a9a2857e006270513b635b11dbb4295","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988606454}
+{"type":"event","key":"v2:39b787125301e4ab81e525a4e6b68468e9711b687b6685b829157db80f51d64e","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988606534}
+{"type":"started","key":"v2:00daa4aa411d48d7b0727e050f70df194d0910614a55151999a1bf05549938aa","timestamp":1784988606534}
+{"type":"event","key":"v2:00daa4aa411d48d7b0727e050f70df194d0910614a55151999a1bf05549938aa","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988606539}
+{"type":"started","key":"v2:75bf781060fdda5d1b3460e970da095d420a63e98f16f08bd493017137e8eaaf","timestamp":1784988606838}
+{"type":"event","key":"v2:0dcb2c44997ecb9c74d02dd3539d48b9e8a28b1315b67f4aa9939ab13049d582","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988606838}
+{"type":"event","key":"v2:75bf781060fdda5d1b3460e970da095d420a63e98f16f08bd493017137e8eaaf","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988606840}
+{"type":"event","key":"v2:c3401d42d1cfe1a3bfa3576d58342374a00cb151b2f4f083f0ee4004091c09f5","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988607109}
+{"type":"started","key":"v2:502c9a9c389ce28ae02c486f6b4fdcd8b1f8668769b88c1f4fd8b1ed2c288ed9","timestamp":1784988607109}
+{"type":"event","key":"v2:502c9a9c389ce28ae02c486f6b4fdcd8b1f8668769b88c1f4fd8b1ed2c288ed9","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988607113}
+{"type":"event","key":"v2:9b735af03bd30a76a24ec002eb35429e75a5fc2e508b1feb9b3a9d4fa2fd22bc","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988607449}
+{"type":"started","key":"v2:c78c85b21823d1a0d35132c9fcb9a364cc1280cfc33fde9545823fe46d54bf8d","timestamp":1784988607449}
+{"type":"event","key":"v2:c78c85b21823d1a0d35132c9fcb9a364cc1280cfc33fde9545823fe46d54bf8d","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988607454}
+{"type":"started","key":"v2:3d989e4c860388a426aa5ee14399b1112e7f7f67a267cc56c20a4a5e78104181","timestamp":1784988607770}
+{"type":"event","key":"v2:d66ad87757f20cb86cb91d4700dd4fa006d7aeea20cb88f32d69fb89eaf5ece8","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988607770}
+{"type":"event","key":"v2:3d989e4c860388a426aa5ee14399b1112e7f7f67a267cc56c20a4a5e78104181","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988607773}
+{"type":"event","key":"v2:7bc7a8de7c656852824bae8e14747413c7c32d70a6ae533b4bc354a89b1504c2","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988607926}
+{"type":"started","key":"v2:6024c1d785bf1aca82a86f5365d78a501cc7092265f51654c52877f60832ebd6","timestamp":1784988607926}
+{"type":"event","key":"v2:6024c1d785bf1aca82a86f5365d78a501cc7092265f51654c52877f60832ebd6","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988607931}
+{"type":"event","key":"v2:07b4d0985b4e842bcd7bbda853c5be5cad15bcb207478b94938f856355c782a1","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988608086}
+{"type":"started","key":"v2:b6a2ade0f5e0be945611265e57684594d4f63f36f6a3ac8fb8af3329262fd495","timestamp":1784988608086}
+{"type":"event","key":"v2:b6a2ade0f5e0be945611265e57684594d4f63f36f6a3ac8fb8af3329262fd495","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988608093}
+{"type":"started","key":"v2:6e61454d2a76f76883979fb01c0620cc251feccb8ae67ba69f69c351c0fa1097","timestamp":1784988608385}
+{"type":"event","key":"v2:502c9a9c389ce28ae02c486f6b4fdcd8b1f8668769b88c1f4fd8b1ed2c288ed9","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988608385}
+{"type":"event","key":"v2:6e61454d2a76f76883979fb01c0620cc251feccb8ae67ba69f69c351c0fa1097","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988608393}
+{"type":"event","key":"v2:cedf8aa3818f743af763d04ae6d04bd27a9a2857e006270513b635b11dbb4295","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988608396}
+{"type":"started","key":"v2:ce9e6ccb04ce0518f43e7523052d0a96ab3fce2de218101970dbdaa87bcc3fda","timestamp":1784988608396}
+{"type":"event","key":"v2:ce9e6ccb04ce0518f43e7523052d0a96ab3fce2de218101970dbdaa87bcc3fda","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988608401}
+{"type":"event","key":"v2:00daa4aa411d48d7b0727e050f70df194d0910614a55151999a1bf05549938aa","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988608490}
+{"type":"started","key":"v2:abd1bea116ca04023cd72894d15e1820f5d7cbda6d4f5b9a88bffad3ff267019","timestamp":1784988608490}
+{"type":"event","key":"v2:abd1bea116ca04023cd72894d15e1820f5d7cbda6d4f5b9a88bffad3ff267019","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988608494}
+{"type":"started","key":"v2:b07f7c76874ceeb930fa57dd3d5d1ce99c22795efb586093f0d5da2e29105f53","timestamp":1784988608734}
+{"type":"event","key":"v2:75bf781060fdda5d1b3460e970da095d420a63e98f16f08bd493017137e8eaaf","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988608734}
+{"type":"event","key":"v2:b07f7c76874ceeb930fa57dd3d5d1ce99c22795efb586093f0d5da2e29105f53","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988608739}
+{"type":"event","key":"v2:b6a2ade0f5e0be945611265e57684594d4f63f36f6a3ac8fb8af3329262fd495","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988609102}
+{"type":"started","key":"v2:18daa60a90224f27b6542a221e098d9f22ee5a153c669af0dffb4008d0b6b819","timestamp":1784988609102}
+{"type":"event","key":"v2:18daa60a90224f27b6542a221e098d9f22ee5a153c669af0dffb4008d0b6b819","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988609106}
+{"type":"event","key":"v2:c78c85b21823d1a0d35132c9fcb9a364cc1280cfc33fde9545823fe46d54bf8d","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988609340}
+{"type":"started","key":"v2:a9ae88ba6383105c454201664169c071840dcfed85fc60f1651c328eb083aaee","timestamp":1784988609340}
+{"type":"event","key":"v2:a9ae88ba6383105c454201664169c071840dcfed85fc60f1651c328eb083aaee","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988609345}
+{"type":"event","key":"v2:3d989e4c860388a426aa5ee14399b1112e7f7f67a267cc56c20a4a5e78104181","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988609403}
+{"type":"started","key":"v2:0d2d125108f790499a473c9677c50de6051972d5be23e63fd648dc2b4878d17a","timestamp":1784988609403}
+{"type":"event","key":"v2:0d2d125108f790499a473c9677c50de6051972d5be23e63fd648dc2b4878d17a","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988609409}
+{"type":"started","key":"v2:b033648f7d5fa5c4e54813e7ec0b46625ee2c61c313673c5dea5120618601c06","timestamp":1784988609642}
+{"type":"event","key":"v2:6024c1d785bf1aca82a86f5365d78a501cc7092265f51654c52877f60832ebd6","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988609642}
+{"type":"event","key":"v2:b033648f7d5fa5c4e54813e7ec0b46625ee2c61c313673c5dea5120618601c06","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988609646}
+{"type":"event","key":"v2:ce9e6ccb04ce0518f43e7523052d0a96ab3fce2de218101970dbdaa87bcc3fda","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988609868}
+{"type":"started","key":"v2:08f0f9f4f94c0a1505d2c5dbb869aa83de2f2cd81debb19aadb3ef6675b1176b","timestamp":1784988609868}
+{"type":"event","key":"v2:08f0f9f4f94c0a1505d2c5dbb869aa83de2f2cd81debb19aadb3ef6675b1176b","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988609870}
+{"type":"started","key":"v2:cf86aa752b6cf38e05da504711335ac2780702757f56e59d848fbb723c3834c6","timestamp":1784988609948}
+{"type":"event","key":"v2:6e61454d2a76f76883979fb01c0620cc251feccb8ae67ba69f69c351c0fa1097","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988609948}
+{"type":"event","key":"v2:cf86aa752b6cf38e05da504711335ac2780702757f56e59d848fbb723c3834c6","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988609953}
+{"type":"event","key":"v2:abd1bea116ca04023cd72894d15e1820f5d7cbda6d4f5b9a88bffad3ff267019","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988610048}
+{"type":"started","key":"v2:b69c6a62e27c43eb6c20bc6020701899bec79f3e07dc0cc28f4825848fcb4ccd","timestamp":1784988610048}
+{"type":"event","key":"v2:b69c6a62e27c43eb6c20bc6020701899bec79f3e07dc0cc28f4825848fcb4ccd","event":{"kind":"attempt_started","attempt":1,"maxAttempts":6},"timestamp":1784988610053}
+{"type":"event","key":"v2:b07f7c76874ceeb930fa57dd3d5d1ce99c22795efb586093f0d5da2e29105f53","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988610492}
+{"type":"event","key":"v2:18daa60a90224f27b6542a221e098d9f22ee5a153c669af0dffb4008d0b6b819","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988610651}
+{"type":"event","key":"v2:0d2d125108f790499a473c9677c50de6051972d5be23e63fd648dc2b4878d17a","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988610859}
+{"type":"event","key":"v2:a9ae88ba6383105c454201664169c071840dcfed85fc60f1651c328eb083aaee","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988610995}
+{"type":"event","key":"v2:b033648f7d5fa5c4e54813e7ec0b46625ee2c61c313673c5dea5120618601c06","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988611043}
+{"type":"event","key":"v2:08f0f9f4f94c0a1505d2c5dbb869aa83de2f2cd81debb19aadb3ef6675b1176b","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988611079}
+{"type":"event","key":"v2:b69c6a62e27c43eb6c20bc6020701899bec79f3e07dc0cc28f4825848fcb4ccd","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988611398}
+{"type":"event","key":"v2:cf86aa752b6cf38e05da504711335ac2780702757f56e59d848fbb723c3834c6","event":{"kind":"error","attempt":1,"reason":"error","error":"This conversation contains sensitive content. Try switching models or  start a new session (input /clear)"},"timestamp":1784988611765}

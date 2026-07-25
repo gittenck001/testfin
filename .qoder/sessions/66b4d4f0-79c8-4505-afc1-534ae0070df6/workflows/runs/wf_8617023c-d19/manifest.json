@@ -1,0 +1,263 @@
+{
+  "runId": "wf_8617023c-d19",
+  "workflowName": "bilingual-md-translate",
+  "scriptPath": "/Users/peter/llms/test-pdf-md57/.qoder/sessions/66b4d4f0-79c8-4505-afc1-534ae0070df6/workflows/scripts/bilingual-md-translate-wf_8617023c-d19.js",
+  "source": "inline",
+  "meta": {
+    "name": "bilingual-md-translate",
+    "description": "Translate markdown files under output/ into English+Chinese bilingual versions, verify completeness, and polish formatting",
+    "phases": [
+      {
+        "title": "Discover",
+        "detail": "find md files and compute paragraph-safe chunk boundaries"
+      },
+      {
+        "title": "Translate",
+        "detail": "parallel chunk translation into bilingual format"
+      },
+      {
+        "title": "Merge",
+        "detail": "merge chunk parts into final bilingual file"
+      },
+      {
+        "title": "Verify",
+        "detail": "completeness check against original"
+      },
+      {
+        "title": "Polish",
+        "detail": "beautify formatting and clean up"
+      }
+    ]
+  },
+  "createdAt": "2026-07-25T14:04:01.848Z",
+  "updatedAt": "2026-07-25T14:05:22.334Z",
+  "status": "completed",
+  "outputPath": "/Users/peter/llms/test-pdf-md57/.qoder/sessions/66b4d4f0-79c8-4505-afc1-534ae0070df6/workflows/runs/wf_8617023c-d19/output.json",
+  "agents": [
+    {
+      "index": 1,
+      "label": "discover-files",
+      "phaseIndex": 1,
+      "phaseTitle": "Discover",
+      "journalKey": "v2:0a1812c9ac767b1fb16d0a486874f51df07c1339c179da75f2f7ae21ae2ad0ec",
+      "agentId": "aworkflow-subagent-b617a086f494186d",
+      "agentType": "workflow-subagent",
+      "state": "done",
+      "attempts": 1,
+      "outputPath": "/private/tmp/qoder-cli-502/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/tasks/aworkflow-subagent-b617a086f494186d.output",
+      "transcriptPath": "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-b617a086f494186d.jsonl",
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-b617a086f494186d.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 2,
+      "label": "opus5-chunk-0",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:fc07ef9957e5339a8bd05f76dcb9324da38da9463c1ad8652d51b8e9c58e5364",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-e4db97f5c9299c83.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 3,
+      "label": "opus5-chunk-1",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:1ef777b3729efed2064c3d9fe471d7b3aee7b38c7592645ca1dee8ec8564f93b",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-2d624aa6a2c6df5d.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 4,
+      "label": "opus5-chunk-2",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:5de88639681238e7b9a0123a258f48cb8f31d4d92a567446992274d55f58e218",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-ffe1cece68e08be0.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 5,
+      "label": "opus5-chunk-3",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:2e2a919a38ff2c0e00e3fab88eb31f5d8830e6e011c9c6cdc29713c1285b6b7b",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-77111357a3e63a4d.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 6,
+      "label": "opus5-chunk-4",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:aeacc1b39279aa20464b6ea884a984f6a3ba207265f3469703cc5f2c6d78e299",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-74e95e7297fa29cf.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 7,
+      "label": "opus5-chunk-5",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:78199248230fa48a227078f83383ed99de60d272e3132190292443b0b867d797",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-7cc8625731a1d0f1.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 8,
+      "label": "opus5-chunk-6",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:4a99181413ef3fe0a19b9dd798579bd6a50e160ee72f7eff31416876957659e5",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-ff3c68dbb358b629.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 9,
+      "label": "opus5-chunk-7",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:2f1086140aed0428e2c677282ddf4accd87b87a1c3a576f385d5715d16944e44",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-60889449a019b4f1.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 10,
+      "label": "opus5-chunk-8",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:da4c9ed4f0c2d76d95c95a9f2f4c28c3a46b9a3ca12f1462deaf90245af9c519",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-9ea7b390b9a3d05a.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 11,
+      "label": "opus5-chunk-9",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:9c7d50d4314d2371f7702d0125f953c943acdceb06a310ab83f786d8d18b4a33",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-53b7d01dd795d241.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 12,
+      "label": "opus5-chunk-10",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:b4948b4292499931ac36f8f8b53159cdad6e56ed8ff9e90a55a6a5cc52df6f16",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-56f3952b46cf342a.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 13,
+      "label": "opus5-chunk-11",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:0fb5dc997e08e2a097d1a8d5b72ca9ed53359f8acb3c9eb3b4abc47d83d07d55",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-161ad2372594711a.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 14,
+      "label": "opus5-chunk-12",
+      "phaseIndex": 2,
+      "phaseTitle": "Translate",
+      "journalKey": "v2:b791f2ba56eb521cbc176356916b4049139be970923bf1248eeba4fc631312c0",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-b8a4a97a8ca690d0.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 15,
+      "label": "opus5-merge",
+      "phaseIndex": 3,
+      "phaseTitle": "Merge",
+      "journalKey": "v2:acf81abcce9f53c2b923115e7dff150588986785a45e88b6a29804269a460c2b",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-f181a17b3a6e39e4.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 16,
+      "label": "opus5-verify",
+      "phaseIndex": 4,
+      "phaseTitle": "Verify",
+      "journalKey": "v2:7152aa1f6cdf84a1a873dbde86599a1834f1e4d67dd2567e9a37834721796335",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-991dbcf7c9c7dd49.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    },
+    {
+      "index": 17,
+      "label": "opus5-polish",
+      "phaseIndex": 5,
+      "phaseTitle": "Polish",
+      "journalKey": "v2:e623837aed35e528f3c8ab96aa8d7baf34c01457101fd825e0e64b6d9ddd13fa",
+      "state": "error",
+      "attempts": 1,
+      "attemptTranscriptPaths": [
+        "/Users/peter/.qoder/projects/-Users-peter-llms-test-pdf-md57/66b4d4f0-79c8-4505-afc1-534ae0070df6/subagents/agent-aworkflow-subagent-79c67a36e5c3ecb5.jsonl"
+      ],
+      "updatedAt": "2026-07-25T14:05:22.332Z"
+    }
+  ]
+}
